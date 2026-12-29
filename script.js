@@ -10,8 +10,8 @@
  * Server Settings → Widget → Enable Server Widget.
  */
 const CONFIG = {
-  inviteUrl: "",
-  serverId: ""
+  inviteUrl: "https://discord.gg/A4jtyDZPeq",
+  serverId: "1587470563218301052"
 };
 
 (() => {
